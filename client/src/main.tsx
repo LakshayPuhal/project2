@@ -1,7 +1,11 @@
+// client/src/main.tsx
 import React from 'react'
 import ReactDOM from 'react-dom/client'
 import App from './App'
-import './index.css'
+import './index.css' // your app styles
+
+// CORRECT WAY:
+import 'react-hot-toast/dist/index.css'
 
 ReactDOM.createRoot(document.getElementById('root')!).render(
   <React.StrictMode>

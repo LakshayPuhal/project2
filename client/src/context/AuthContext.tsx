@@ -1,3 +1,4 @@
+import React from "react";
 // client/src/context/AuthContext.tsx
 import {
   createContext,
