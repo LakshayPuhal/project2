@@ -1,0 +1,8 @@
+/Users/lakshaypuhal/Documents/Projects/ProjectManager/server/API/obj/Debug/net8.0/API.csproj.AssemblyReference.cache
+/Users/lakshaypuhal/Documents/Projects/ProjectManager/server/API/obj/Debug/net8.0/rpswa.dswa.cache.json
+/Users/lakshaypuhal/Documents/Projects/ProjectManager/server/API/obj/Debug/net8.0/API.GeneratedMSBuildEditorConfig.editorconfig
+/Users/lakshaypuhal/Documents/Projects/ProjectManager/server/API/obj/Debug/net8.0/API.AssemblyInfoInputs.cache
+/Users/lakshaypuhal/Documents/Projects/ProjectManager/server/API/obj/Debug/net8.0/API.AssemblyInfo.cs
+/Users/lakshaypuhal/Documents/Projects/ProjectManager/server/API/obj/Debug/net8.0/API.csproj.CoreCompileInputs.cache
+/Users/lakshaypuhal/Documents/Projects/ProjectManager/server/API/obj/Debug/net8.0/API.MvcApplicationPartsAssemblyInfo.cs
+/Users/lakshaypuhal/Documents/Projects/ProjectManager/server/API/obj/Debug/net8.0/API.MvcApplicationPartsAssemblyInfo.cache

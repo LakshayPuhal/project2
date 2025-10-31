@@ -1,0 +1,11 @@
+/Users/lakshaypuhal/Documents/Projects/ProjectManager/server/DTOs/bin/Debug/net9.0/DTOs.deps.json
+/Users/lakshaypuhal/Documents/Projects/ProjectManager/server/DTOs/bin/Debug/net9.0/DTOs.dll
+/Users/lakshaypuhal/Documents/Projects/ProjectManager/server/DTOs/bin/Debug/net9.0/DTOs.pdb
+/Users/lakshaypuhal/Documents/Projects/ProjectManager/server/DTOs/obj/Debug/net9.0/DTOs.GeneratedMSBuildEditorConfig.editorconfig
+/Users/lakshaypuhal/Documents/Projects/ProjectManager/server/DTOs/obj/Debug/net9.0/DTOs.AssemblyInfoInputs.cache
+/Users/lakshaypuhal/Documents/Projects/ProjectManager/server/DTOs/obj/Debug/net9.0/DTOs.AssemblyInfo.cs
+/Users/lakshaypuhal/Documents/Projects/ProjectManager/server/DTOs/obj/Debug/net9.0/DTOs.csproj.CoreCompileInputs.cache
+/Users/lakshaypuhal/Documents/Projects/ProjectManager/server/DTOs/obj/Debug/net9.0/DTOs.dll
+/Users/lakshaypuhal/Documents/Projects/ProjectManager/server/DTOs/obj/Debug/net9.0/refint/DTOs.dll
+/Users/lakshaypuhal/Documents/Projects/ProjectManager/server/DTOs/obj/Debug/net9.0/DTOs.pdb
+/Users/lakshaypuhal/Documents/Projects/ProjectManager/server/DTOs/obj/Debug/net9.0/ref/DTOs.dll
